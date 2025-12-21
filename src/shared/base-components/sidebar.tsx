@@ -5,25 +5,25 @@ import { Slot } from "@radix-ui/react-slot"
 import { cva, type VariantProps } from "class-variance-authority"
 import { PanelLeftIcon } from "lucide-react"
 
-import { useIsMobile } from "@/shared/hooks/use-mobile"
-import { cn } from "@/shared/lib/utils"
-import { Button } from "@/shared/base-components/button"
-import { Input } from "@/shared/base-components/input"
-import { Separator } from "@/shared/base-components/separator"
+import { useIsMobile } from "@/src/shared/hooks/use-mobile"
+import { cn } from "@/src/shared/lib/utils"
+import { Button } from "@/src/shared/base-components/button"
+import { Input } from "@/src/shared/base-components/input"
+import { Separator } from "@/src/shared/base-components/separator"
 import {
   Sheet,
   SheetContent,
   SheetDescription,
   SheetHeader,
   SheetTitle,
-} from "@/shared/base-components/sheet"
-import { Skeleton } from "@/shared/base-components/skeleton"
+} from "@/src/shared/base-components/sheet"
+import { Skeleton } from "@/src/shared/base-components/skeleton"
 import {
   Tooltip,
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@/shared/base-components/tooltip"
+} from "@/src/shared/base-components/tooltip"
 
 const SIDEBAR_COOKIE_NAME = "sidebar_state"
 const SIDEBAR_COOKIE_MAX_AGE = 60 * 60 * 24 * 7

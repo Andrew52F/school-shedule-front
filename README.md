@@ -7,11 +7,11 @@ The project follows Feature-Sliced Design (FSD) architecture:
 ```
 ├── app/                    # Next.js app directory
 │   ├── layout.tsx         # Root layout (uses src/layouts/root-layout.tsx)
-│   └── page.tsx           # Home page (uses src/pages/home-page.tsx)
+│   └── page.tsx           # Home page (uses src/page-components/home-page.tsx)
 └── src/                    # Source code directory
     ├── layouts/           # Layout components used in layout.tsx files
     │   └── root-layout.tsx
-    ├── pages/             # Page components used in page.tsx files
+    ├── page-components/   # Page components used in page.tsx files
     │   └── home-page.tsx
     ├── widgets/           # Widget components
     ├── features/          # Feature components
