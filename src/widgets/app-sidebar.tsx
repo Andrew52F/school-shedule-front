@@ -20,7 +20,7 @@ export function AppSidebar() {
 
   const navItems = [
     {
-      title: "Расписание группы",
+      title: "Расписание класса",
       url: "/schedule/group",
       icon: UsersIcon,
     },

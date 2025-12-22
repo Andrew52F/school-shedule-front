@@ -18,7 +18,7 @@ export function HomePage() {
             </h1>
           </div>
           <p className="text-sm sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
-            Удобная система для просмотра расписания занятий. Выберите нужный раздел для просмотра расписания группы или учителя.
+            Удобная система для просмотра расписания занятий. Выберите нужный раздел для просмотра расписания класса или учителя.
           </p>
         </div>
 
@@ -32,10 +32,10 @@ export function HomePage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <CardTitle className="text-lg sm:text-xl md:text-2xl">
-                    Расписание группы
+                    Расписание класса
                   </CardTitle>
                   <CardDescription className="text-xs sm:text-sm mt-1">
-                    Просмотр расписания занятий для выбранной группы
+                    Просмотр расписания занятий для выбранного класса
                   </CardDescription>
                 </div>
               </div>
@@ -44,7 +44,7 @@ export function HomePage() {
               <Button asChild className="w-full text-sm sm:text-base whitespace-normal h-auto min-h-9 py-2" size="default" variant="default">
                 <Link href="/schedule/group" className="block text-center">
                   Перейти <br/>
-                  к расписанию группы
+                  к расписанию класса
                 </Link>
               </Button>
             </CardContent>
